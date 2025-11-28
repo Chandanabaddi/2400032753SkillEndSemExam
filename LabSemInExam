@@ -1,0 +1,16 @@
+cd "C:\Users\YourName\YourProjectFolder"
+git init
+git add .
+git commit -m "Initial commit of project"
+git remote add origin https://github.com/yourusername/myproject.git
+git branch -M main
+git push -u origin main
+cd "C:\Users\YourName"
+git clone https://github.com/yourusername/myproject.git
+cd "C:\Users\YourName\YourProjectFolder"
+echo "Git synchronization success!" >> readme.txt
+git add .
+git commit -m "Updated readme for synchronization test"
+git push
+cd "C:\Users\YourName\myproject"
+git pull
